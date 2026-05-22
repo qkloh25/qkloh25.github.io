@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gazebo Robot Navigation with ROS | Loh Qian Kai</title>
+    <meta
+      name="description"
+      content="Case study on Gazebo robot navigation using ROS, localization, computer vision, and PID control."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f7f75'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='24' font-family='Arial' font-weight='700' fill='white'%3ELQK%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="detail-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">LQK</a>
+        <div class="nav-links static">
+          <a href="index.html#work">Work</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </nav>
+      <section class="detail-hero">
+        <a class="back-link" href="index.html#work">Back to portfolio</a>
+        <p class="eyebrow">Software Engineering · ROS · 2021</p>
+        <h1>Gazebo Robot to Navigate using ROS</h1>
+        <p>
+          A robotics assignment exploring navigation, localization, object recognition, and control
+          in a Gazebo simulation.
+        </p>
+      </section>
+    </header>
+
+    <main class="case-study">
+      <section class="case-media grid-four" aria-label="ROS navigation images">
+        <img src="assets/images/ARSrobotics2.png" alt="ROS robot navigation map" />
+        <img src="assets/images/ARSrobotics1.jpg" alt="Gazebo robot scene" />
+        <img src="assets/images/ARSrobotics3.jpg" alt="Robot simulation view" />
+        <img src="assets/images/ARSrobotics4.png" alt="ROS navigation output" />
+      </section>
+
+      <article class="article-body">
+        <p>
+          <strong>Project description:</strong> This assignment tackle with the simpler version of a
+          more general robotics question. How to make a robot navigate, search and recognise object
+          safely? There are many challenges to realize this idea. In real world, we have many
+          different road condition, various objects to recognise, very dynamic traffic condition
+          with people walking around, this make the task a lot more difficult.
+        </p>
+
+        <h2>1. Navigation</h2>
+        <p>
+          This model used Robot Operating System (ROS) navigation stack to navigate with the map.
+          The navigation stack have many components work together to come out with a plan to
+          navigate to a goal way point. The design involve a global planner which utilize the map
+          acquired to plan out a path and a local planner which can adapt and improve the global
+          plan locally by taking shorter path.
+        </p>
+
+        <h2>2. Self-Localization</h2>
+        <p>
+          The robot have problem with self-localization with limited sensor and knowledge of
+          environment. A ROS built-in probablistic model has been implemented to make the robot
+          localize itself in the map.
+        </p>
+
+        <h2>3. Computer Vision</h2>
+        <p>
+          We also implemented cv2 to do computer vision. Object detectoion is done by filtering out
+          the colour we want and command the robot to walk towards the object when the condition is
+          satisfied.
+        </p>
+
+        <h2>4. Proportional Integral Derivative (PID) Control</h2>
+        <p>
+          This is the biggest learning outcome of the project. The idea of PID control is very
+          refreshing to me and I managed to implement them. I am amazed by how well the PID control
+          perform.
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <p>Portfolio content adapted from qkloh25.github.io.</p>
+      <a href="index.html#work">Back to projects</a>
+    </footer>
+  </body>
+</html>
