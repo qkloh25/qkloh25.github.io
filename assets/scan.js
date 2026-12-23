@@ -7,6 +7,7 @@
   const model = scene.querySelector(".knight");
   const solid = scene.querySelector(".solid");
   const points = scene.querySelector(".points");
+  const bands = [...scene.querySelectorAll(".band")]; // farthest first
   const canvas = scene.querySelector("canvas");
   const ctx = canvas.getContext("2d", { alpha: true });
   if (!ctx) return;
@@ -34,19 +35,22 @@
     {
       label: "02 / 02 · The scan",
       title: "Depth<br />emerges.",
-      text: "The projector shifts stripes across the knight while the camera captures each shift. I recover the phase from the brightness changes at each pixel, then use the calibrated camera and projector to triangulate each point in 3D.",
+      text: "The projector shifts stripes across the knight while the camera captures each shift. I recover the phase from the brightness changes at each pixel, then use the calibrated camera and projector to triangulate each point in 3D. The colours show distance from the camera: green is farthest and white is nearest.",
       action: "Finish tour",
     },
   ];
 
   // One scan, in milliseconds. The stripes shift through a single round, then a
-  // beam crosses the knight and each point drops into place behind it.
+  // beam crosses the knight and each point drops into place behind it. Then the
+  // height bands fill in, from the farthest to the nearest.
   const shiftMs = 700;
   const sweepMs = 950;
   const settleMs = 450;
+  const bandMs = 75; // between one band and the next
+  const fadeMs = 260;
+  const fillMs = (bands.length - 1) * bandMs + fadeMs;
 
   const atlas = new Image();
-  const initialPosition = Number(slider.value);
   const side = canvas.width;
   const cells = 128; // across and down the point image, each about one point wide
   const edge = cell => Math.ceil(cell * side / cells - 0.5);
@@ -59,7 +63,7 @@
   let fringes = null;
 
   // The knight lies between these fractions of the frame's width. Keep the wipe
-  // inside them, so either end of the slider shows all object or all points.
+  // inside them, so either end of the slider shows all object or all map.
   const leftEdge = 0.18;
   const rightEdge = 0.84;
   const span = rightEdge - leftEdge;
@@ -91,6 +95,13 @@
     ctx.globalCompositeOperation = "source-over";
   }
 
+  // Age is in milliseconds since the first band started. The points stay until the
+  // last band covers them.
+  function fill(age) {
+    bands.forEach((band, index) => { band.style.opacity = clamp((age - index * bandMs) / fadeMs); });
+    points.style.opacity = clamp((fillMs - age) / fadeMs);
+  }
+
   // The solid knight ends where the stripes start, and the stripes end at the
   // beam. Finished points begin at the beam too, unless some are still moving.
   function lay(stripes, beam, degrees = 0, finished = beam) {
@@ -106,7 +117,8 @@
   function render() {
     const portion = slider.valueAsNumber / 100;
     const object = step === 0 || (step === -1 && portion === 0);
-    let view = "Ivory knight with a band of striped light and a 3D point cloud";
+    let view = "Ivory knight with a band of striped light and a height map";
+    fill(Infinity);
     if (object) {
       view = "Solid ivory knight";
       lay(1, 1);
@@ -114,14 +126,14 @@
       view = "Projected stripes on the knight";
       lay(0, 1, held);
     } else if (step === 1 || portion === 1) {
-      view = "Point cloud of the knight";
+      view = "Height map of the knight";
       lay(0, 0);
     } else {
       lay(stripesAt(portion), frontAt(portion));
     }
     solid.alt = view;
     slider.setAttribute("aria-valuetext", step === -1 && portion > 0 && portion < 1
-      ? slider.value + "% towards the point cloud" : view);
+      ? slider.value + "% towards the height map" : view);
     replay.hidden = object || reducedMotion.matches;
     readout.textContent = "Replay";
     angles.forEach(button => {
@@ -160,20 +172,20 @@
       replay.hidden = true;
       return lay(1, 1);
     }
-    const goal = step === 1 ? 1 : initialPosition / 100;
     const shift = Math.min(1, clock / shiftMs);
     const time = (clock - shiftMs) / sweepMs; // 0 when the beam starts, 1 when it stops
     const swept = moment => Math.sin(clamp(moment) * Math.PI / 2);
-    const beam = frontAt(goal * swept(time));
-    const finished = Math.ceil(frontAt(goal * swept(time - settleMs / sweepMs)) * cells);
-    if (step === -1) slider.value = 100 * goal * swept(time);
-    lay(leftEdge + (stripesAt(goal) - leftEdge) * swept(time), beam, 360 * shift, edge(finished) / side);
+    const beam = frontAt(swept(time));
+    const finished = Math.ceil(frontAt(swept(time - settleMs / sweepMs)) * cells);
+    if (step === -1) slider.value = 100 * swept(time);
+    fill(clock - shiftMs - sweepMs - settleMs);
+    lay(leftEdge, beam, 360 * shift, edge(finished) / side);
 
     // Points the beam has just passed start out scattered and white. They ease into
-    // place and cool to blue as they age.
+    // place and take on their colour as they age.
     ctx.fillStyle = "#f0faff";
     for (let col = Math.floor(beam * cells); col < finished; col++) {
-      const passed = clamp((rightEdge - (col + 0.5) / cells) / span / goal);
+      const passed = clamp((rightEdge - (col + 0.5) / cells) / span);
       const age = (time - Math.asin(passed) * 2 / Math.PI) * sweepMs / settleMs;
       const left = Math.max(edge(col), Math.round(beam * side));
       const width = edge(col + 1) - left;
@@ -200,7 +212,7 @@
     // Capped, so that a scan interrupted by another tab picks up where it stopped.
     clock += Math.min(50, now - (lastTime ?? now));
     lastTime = now;
-    if (clock >= shiftMs + sweepMs + settleMs) return rest();
+    if (clock >= shiftMs + sweepMs + settleMs + fillMs) return rest();
     drawScan();
     frame = requestAnimationFrame(tick);
   }
@@ -212,7 +224,7 @@
 
   function rest() {
     stop();
-    slider.value = step === 0 ? 0 : initialPosition;
+    slider.value = step === 0 ? 0 : 100;
     render();
   }
 
@@ -292,7 +304,7 @@
       if (step >= 0) showStep(-1);
     });
     replay.addEventListener("click", () => scan());
-    // Hold the stripes at one shift. Press the same angle again to return to the points.
+    // Hold the stripes at one shift. Press the same angle again to return to the map.
     angles.forEach(button => button.addEventListener("click", () => {
       const angle = Number(button.dataset.angle);
       stop();
