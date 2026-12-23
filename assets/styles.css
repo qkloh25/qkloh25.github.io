@@ -154,8 +154,8 @@ button { border: 0; padding: 0; background: none; }
 .ready .solid { clip-path: inset(0 calc(100% - var(--surface)) 0 0); }
 .ready .points { visibility: visible; clip-path: inset(0 0 0 var(--front)); }
 .ready canvas { visibility: visible; }
-.split .beam {
-  position: absolute; top: 2.5%; bottom: 2.5%; left: var(--front); width: 1px;
+.ready .beam {
+  position: absolute; top: 2.5%; bottom: 2.5%; left: var(--beam); width: 1px; opacity: var(--glow);
   background: #caf1fff2; box-shadow: 0 0 9px 1px #b2e0ff70; pointer-events: none;
 }
 .plinth {
@@ -170,16 +170,14 @@ button { border: 0; padding: 0; background: none; }
 .tl, .tr { top: 3%; }
 .bl, .br { bottom: 3%; }
 .scan-label { position: absolute; top: 6%; right: 4%; text-transform: uppercase; text-align: right; pointer-events: none; }
-.phase-toggle {
+.replay {
   display: flex; align-items: center; gap: 6px;
   position: absolute; top: calc(6% - 10px); left: calc(4% - 7px);
   min-height: 44px; padding: 6px; font-variant-numeric: tabular-nums;
 }
-.phase-toggle:hover { color: var(--white); }
-.phase-toggle svg { width: 18px; height: 18px; }
-.pause { fill: none; stroke: currentColor; stroke-width: 2.5; }
-.play { fill: currentColor; }
-.phase-toggle.paused .pause, .phase-toggle:not(.paused) .play { display: none; }
+.replay:hover { color: var(--white); }
+.replay svg { width: 18px; height: 18px; }
+.replay path { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .scan figcaption { margin: 12px 1% 0; min-height: 44px; }
 .scan-range, .exposures {
   display: flex; align-items: center; gap: clamp(10px, 1.5vw, 22px); color: var(--light);
@@ -207,6 +205,7 @@ button { border: 0; padding: 0; background: none; }
   flex: 1; border: 1px solid #565d67; min-height: 44px; border-radius: 5px;
 }
 .exposures button:hover { border-color: var(--paper); }
+.exposures .lit { border-color: var(--paper); background: #ffffff24; }
 .exposures button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
 
 /* Experience */
@@ -399,8 +398,8 @@ details[open] > summary::after { transform: rotate(0); }
   .hero-actions .button { padding-inline: 12px; gap: 10px; font-size: .86rem; }
   .hero .text-link { font-size: .86rem; }
   .hero-text { max-width: 36ch; }
-  .phase-toggle { font-size: .68rem; gap: 3px; }
-  .phase-toggle svg { width: 15px; height: 15px; }
+  .replay { font-size: .68rem; gap: 3px; }
+  .replay svg { width: 15px; height: 15px; }
   .scan-label { font-size: .65rem; }
   .scan-range { gap: 8px; font-size: .7rem; }
   .role, .paper { grid-template-columns: 145px 1fr; gap: 29px; }
@@ -430,7 +429,7 @@ details[open] > summary::after { transform: rotate(0); }
   .scan-scene { aspect-ratio: 1.22; }
   .plinth { width: 69%; }
   .scan figcaption { margin-top: 3px; }
-  .phase-toggle { gap: 5px; font-size: .74rem; }
+  .replay { gap: 5px; font-size: .74rem; }
   .scan-range { font-size: .745rem; }
   .section { padding-block: 45px; }
   .section-heading { flex-direction: column; gap: 10px; margin-bottom: 24px; }

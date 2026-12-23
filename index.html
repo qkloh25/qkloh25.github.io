@@ -104,10 +104,9 @@
               <span class="cross tl" aria-hidden="true"></span><span class="cross tr" aria-hidden="true"></span>
               <span class="cross bl" aria-hidden="true"></span><span class="cross br" aria-hidden="true"></span>
               <span class="scan-label" aria-hidden="true">Simulated<br />scan</span>
-              <button class="phase-toggle" type="button" aria-label="Pause phase shifting" hidden>
-                <svg class="pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10" /></svg>
-                <svg class="play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6Z" /></svg>
-                <span aria-hidden="true">φ <span id="angle">000°</span></span>
+              <button class="replay" type="button" aria-label="Replay the scan" hidden>
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 8A5.2 5.2 0 1 1 11.4 4.1M11.8 1.2v3.2H8.6" /></svg>
+                <span aria-hidden="true">Replay</span>
               </button>
             </div>
             <figcaption>
@@ -121,7 +120,7 @@
                 </label>
                 <span>Point cloud</span>
               </div>
-              <div class="exposures" role="group" aria-label="Pause at a phase angle" hidden>
+              <div class="exposures" role="group" aria-label="Show the stripes at one phase shift" hidden>
                 <button type="button" data-angle="0">0°</button>
                 <button type="button" data-angle="90">90°</button>
                 <button type="button" data-angle="180">180°</button>
@@ -155,7 +154,7 @@
             <ul class="work-notes">
               <li>
                 <h4>Reduced measured flatness error from about 120&nbsp;µm to 35&nbsp;µm</h4>
-                <p>I improved the optics and tested the changes experimentally. The measured flatness error came in 15&nbsp;µm below the 50&nbsp;µm target.</p>
+                <p>I improved the optics correction algorithms and tested the changes experimentally. The measured flatness error came in 15&nbsp;µm below the 50&nbsp;µm target.</p>
               </li>
               <li>
                 <h4>Accelerated the phase processing kernel by 19.7× with CUDA</h4>
