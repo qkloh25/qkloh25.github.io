@@ -3,38 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EEG Analysis for Child Epilepsy Detection | Loh Qian Kai</title>
+    <title>EEG Spike Detection | Loh Qian Kai</title>
     <meta
       name="description"
       content="Case study on a three-month EEG research internship using AI to detect epilepsy-related patterns and spikes."
     />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f7f75'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='24' font-family='Arial' font-weight='700' fill='white'%3ELQK%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#14161A" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Montserrat:wght@600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/styles.css" />
   </head>
   <body>
     <header class="detail-header">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="index.html">LQK</a>
-        <div class="nav-links static">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <img src="assets/brand/qk-seal.svg" alt="" width="46" height="46" />
+          <span>Loh Qian Kai</span>
+        </a>
+        <div class="nav-links">
           <a href="index.html#work">Work</a>
-          <a href="index.html#skills">Skills</a>
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
         </div>
       </nav>
-      <section class="detail-hero">
-        <a class="back-link" href="index.html#work">Back to portfolio</a>
+      <section class="detail-hero wrap">
+        <a class="back-link" href="index.html#projects">← Back to projects</a>
         <p class="eyebrow">Machine Learning · Healthcare</p>
-        <h1>3-Months Internship about Research on EEG</h1>
+        <h1>EEG spike detection</h1>
         <p>
           A first research project studying EEG data and developing AI workflows for epilepsy and
           spike detection in sequence data.
@@ -49,57 +52,55 @@
 
       <article class="article-body">
         <p>
-          <strong>Project description:</strong> This is a project in a 3-months internship. This is
-          my very first research project. The task is to study EEG data and try to use AI to detect
-          epilepsy. Later, the customer change the objective and requested me to train a AI to
-          detect spike in the sequence data instead of the epilepsy itself.
+          <strong>Project description:</strong> This was a three-month internship and my very first
+          research project. The task was to study EEG data and try to use AI to detect epilepsy.
+          Later, the customer changed the objective and asked me to train a model to detect spikes
+          in the sequence data instead of epilepsy itself.
         </p>
 
-        <h2>1. Replicating the Papers</h2>
+        <h2>1. Replicating papers</h2>
         <p>
-          I acquired the skill of consuming a paper and replicating them. I know how to
-          differentiate a paper with details and one with missing parts. I am now capable to find
-          key points and highlights of a paper and eventually code them out to replicate their
-          result if all the details are well written.
+          I learned how to read a paper closely and replicate it. I can tell a paper that gives
+          enough detail from one with missing parts. When the details are all there, I can pick out
+          the key points and turn them into code that reproduces the results.
         </p>
 
-        <h2>2. Paper Review</h2>
+        <h2>2. Reviewing papers</h2>
         <p>
-          I learned how to evaluate a paper. Is the paper valid? Is the paper reliable? What is the
-          background of the writers? Is the author expert or new in the filed? I also try to think
-          what could be improved if I were the author.
+          I also learned how to evaluate a paper. Is it valid? Is it reliable? What is the authors’
+          background, and are they experts or new to the field? I tried to think about what I would
+          improve if I were the author.
         </p>
 
-        <h2>3. Develop Data Processing Techniques and AI</h2>
+        <h2>3. Data processing and model training</h2>
         <p>
-          EEG data processing have a very small supporting community. I faced a couple of technical
-          problems, one of the problems is slow data fetch when training a AI model. This caused the
-          GPU is not utilized in the training process. I fix this problem with a original script,
-          and this is one of the biggest creativity of this project that make me proud.
+          EEG data processing has a very small support community, and I ran into a couple of
+          technical problems. One was slow data loading, which left the GPU underused during
+          training. I fixed it with an original script that cut training time from days to hours. It
+          was one of the most creative parts of the project, and I’m proud of it.
         </p>
 
-        <h2>4. Weekly Presentation</h2>
+        <h2>4. Weekly presentations</h2>
         <p>
-          Every week, I have to present my experiment and results in a meeting. This experience make
-          me always feel prepared to present my work precisely and clearly to my supervisor. It keep
-          me stay focus on the goal and results that I can produce so I wouldn't feel lost in the
-          process and fall behind.
+          Every week, I presented my experiments and results in a meeting. I learned to explain my
+          work precisely and clearly to my supervisor. It also kept me focused on the goal, so I
+          didn’t lose my way or fall behind.
         </p>
 
         <h2>5. Summary</h2>
         <p>
-          I managed to train the model and the train accuracy, f1 are all very close to 100%.
-          However, the model performance will drop drasrically if it is used on a new patient. This
-          is very common issue known as domain shift in medical AI. The company and doctor are
-          satisfied with my work and presentation and agree to let me continue work on it if I have
-          any new ideas.
+          I managed to train the model, and its training accuracy and F1 score were both very close
+          to 100%. However, its performance dropped drastically on a new patient’s data. This is a
+          common problem in medical AI, known as domain shift. The company and the doctor were
+          satisfied with my work and presentation, and agreed to let me continue working on it if I
+          had any new ideas.
         </p>
       </article>
     </main>
 
-    <footer class="footer">
-      <p>Portfolio content adapted from qkloh25.github.io.</p>
-      <a href="index.html#work">Back to projects</a>
+    <footer class="footer wrap">
+      <p class="signoff"><img src="assets/brand/seal-qiankai-baiwen.svg" alt="千凱 name seal" width="34" height="64" /><span>© 2026 Loh Qian Kai</span></p>
+      <a href="index.html#projects">Back to projects ↑</a>
     </footer>
   </body>
 </html>

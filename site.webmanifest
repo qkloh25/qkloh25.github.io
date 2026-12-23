@@ -1,0 +1,19 @@
+{
+  "name": "QIAN KAI",
+  "short_name": "QIAN KAI",
+  "icons": [
+    {
+      "src": "android-chrome-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "android-chrome-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#B8322A",
+  "background_color": "#F3F2EE",
+  "display": "standalone"
+}

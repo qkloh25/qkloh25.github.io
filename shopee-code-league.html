@@ -8,31 +8,34 @@
       name="description"
       content="Case study on Shopee Code League 2020 and building a CNN product image recognition model in PyTorch."
     />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f7f75'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='24' font-family='Arial' font-weight='700' fill='white'%3ELQK%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#14161A" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Montserrat:wght@600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/styles.css" />
   </head>
   <body>
     <header class="detail-header">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="index.html">LQK</a>
-        <div class="nav-links static">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <img src="assets/brand/qk-seal.svg" alt="" width="46" height="46" />
+          <span>Loh Qian Kai</span>
+        </a>
+        <div class="nav-links">
           <a href="index.html#work">Work</a>
-          <a href="index.html#skills">Skills</a>
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
         </div>
       </nav>
-      <section class="detail-hero">
-        <a class="back-link" href="index.html#work">Back to portfolio</a>
+      <section class="detail-hero wrap">
+        <a class="back-link" href="index.html#projects">← Back to projects</a>
         <p class="eyebrow">Machine Learning · Competition · 2020</p>
         <h1>Shopee Code League 2020</h1>
         <p>
@@ -50,38 +53,37 @@
 
       <article class="article-body">
         <p>
-          <strong>Project description:</strong> This is a data science competition organised by a
-          e-commence company named Shopee. I joined the competition with very little knowledge about
-          AI. There are many parts in the competition, as a beginner, I only focus on one part of
-          the competition which is to develop a model to recognise the product in a picture. The
-          duration is 2 weeks. I tried my best and manage to achieve an accuracy of 49%.
+          <strong>Project description:</strong> This was a data science competition organised by the
+          e-commerce company Shopee. I joined with very little knowledge of AI. The competition had
+          many parts, and as a beginner I focused on one: developing a model to recognise the
+          product in a picture. It lasted two weeks. I tried my best and reached an accuracy of 49%.
         </p>
 
-        <h2>1. My Very First Experience Training a CNN Model</h2>
+        <h2>1. Training my first CNN</h2>
         <p>
-          This is my first AI project where I need to take care every details of the pipeline. I
-          designed every component of the pipeline, from data preparing, hyper-parameter tuning to
-          evaluation. I done all this using pytorch while learning how to use it.
+          This was my first AI project where I had to take care of every detail of the pipeline. I
+          designed each part, from data preparation and hyperparameter tuning to evaluation. I did
+          it all in PyTorch while learning how to use it.
         </p>
 
-        <h2>2. My Very First Experience to Deal with Big Data</h2>
+        <h2>2. Working with a large dataset</h2>
         <p>
-          The shopee dataset is huge, the dataset contains many product from its platform and occupy
-          nearly 10GB. I learned how to arrange and manage them, and do data augmentation to train
-          for more robust model.
+          The Shopee dataset was huge. It contained many products from the platform and took up
+          nearly 10&nbsp;GB. I learned how to organise and manage it, and used data augmentation to
+          train a more robust model.
         </p>
 
-        <h2>3. Learn to Learn Quick</h2>
+        <h2>3. Learning quickly</h2>
         <p>
-          As someone who had only a little knowledge about CNN. I managed to use pytorch and some
-          template online to train a resnet and achieve an accuracy of 49% in only 2 weeks.
+          I knew only a little about CNNs when I started. Using PyTorch and some templates I found
+          online, I trained a ResNet to an accuracy of 49% in only two weeks.
         </p>
       </article>
     </main>
 
-    <footer class="footer">
-      <p>Portfolio content adapted from qkloh25.github.io.</p>
-      <a href="index.html#work">Back to projects</a>
+    <footer class="footer wrap">
+      <p class="signoff"><img src="assets/brand/seal-qiankai-baiwen.svg" alt="千凱 name seal" width="34" height="64" /><span>© 2026 Loh Qian Kai</span></p>
+      <a href="index.html#projects">Back to projects ↑</a>
     </footer>
   </body>
 </html>

@@ -9,7 +9,23 @@ Static portfolio website built for GitHub Pages using the content and images fro
 - `career-timeline.html` - separate animated career timeline concept page; not linked into the main homepage yet
 - `assets/styles.css` - responsive styling
 - `assets/timeline.css`, `assets/timeline.js` - styling and scroll animation for the timeline concept
-- `assets/main.js` - mobile navigation and project filters
+- `assets/main.js` - project filters and keyboard-accessible image galleries
+- `assets/scan.js` - interactive scan, phase animation and three-step tour
 - `assets/images/` - local project images
 
 Open `index.html` directly or serve the folder with any static web server.
+
+## Knight demonstration
+
+Drag the knight or the slider to compare the solid surface and point cloud.
+Select **How the scan works** and then **Project light** for the full phase
+animation. Pause with the angle control, or select a quarter-cycle exposure.
+The animation respects reduced motion and stops off-screen.
+
+The three `assets/images/knight*.webp` files are registered views of an
+illustrative model. The knight is a simulation, separate from the professional
+results on the page. Keep the artwork aligned in the same square frame.
+The four quadrants of `knight-fringes.webp` store cosine and sine combinations
+of a pattern calculated from the surface depth. The canvas combines them
+with time-dependent weights to shift the projected phase without moving the
+model. Edit `cycleMs` in `assets/scan.js` to adjust the period.

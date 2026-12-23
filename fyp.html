@@ -8,31 +8,34 @@
       name="description"
       content="Case study on variable autonomy robotic guidance based on human stress levels indicated by physiological signals."
     />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f7f75'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='24' font-family='Arial' font-weight='700' fill='white'%3ELQK%3C/text%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#14161A" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Montserrat:wght@600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/styles.css" />
   </head>
   <body>
     <header class="detail-header">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="index.html">LQK</a>
-        <div class="nav-links static">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <img src="assets/brand/qk-seal.svg" alt="" width="46" height="46" />
+          <span>Loh Qian Kai</span>
+        </a>
+        <div class="nav-links">
           <a href="index.html#work">Work</a>
-          <a href="index.html#skills">Skills</a>
           <a href="index.html#about">About</a>
           <a href="index.html#contact">Contact</a>
         </div>
       </nav>
-      <section class="detail-hero">
-        <a class="back-link" href="index.html#work">Back to portfolio</a>
+      <section class="detail-hero wrap">
+        <a class="back-link" href="index.html#projects">← Back to projects</a>
         <p class="eyebrow">Machine Learning · Robotics · 2021</p>
         <h1>Variable Autonomy Robotic Guidance Based on Human Stress Levels</h1>
         <p>
@@ -44,64 +47,61 @@
 
     <main class="case-study">
       <section class="case-media grid-four" aria-label="Project images">
-        <img src="assets/images/FYP1.png" alt="Final year project interface" />
-        <img src="assets/images/FYP2.jpg" alt="Robotic guidance setup" />
+        <img src="assets/images/FYP1.png" alt="Haptic device for force feedback" />
+        <img src="assets/images/FYP2.jpg" alt="Skin conductance sensors on a hand" />
         <img src="assets/images/tiltboard.png" alt="Tilt board simulation" />
-        <img src="assets/images/ball_motion2.png" alt="Ball motion graph" />
+        <img src="assets/images/ball_motion2.png" alt="Ball motion in the CHAI3D simulation" />
       </section>
 
       <article class="article-body">
         <p>
-          <strong>Project description:</strong> This is an on-going final-year project about
-          human-robot interaction. The aim of the project is to find a good agreement in
-          shared-control between human and robot decision maker by investigating the possibility of
-          using physiological signals to improve the overall performance of shared-control.
+          <strong>Project description:</strong> My final-year project explored human-robot
+          interaction. The aim was to find a good balance of shared control between a human and a
+          robot, by investigating whether physiological signals could improve its overall
+          performance.
         </p>
 
-        <h2>1. Predict Cognitive Load Level using Electrodermal Activity (EDA)</h2>
+        <h2>1. Predicting cognitive load from electrodermal activity (EDA)</h2>
         <p>
-          EDA is the electricity activity on human skin. There are studies showed that skin
-          conductance level have noticeable change when the subject were facing difficult task. This
-          project aim to extract this correlation and used this information to predict cognitive
-          load level to have better robotics assistance to the subject.
+          EDA is the electrical activity of human skin. Studies have shown that skin conductance
+          changes noticeably when a person faces a difficult task. This project aimed to use that
+          link to predict cognitive load, so that the robot could give better assistance.
         </p>
 
-        <h2>2. Shared-Control Mechanism</h2>
+        <h2>2. Shared control</h2>
         <p>
-          How much control should be given to the robot? What is the evaluation of a shared-control
-          mechanism? Is shared-control superior than full human control or full robot control? These
-          are the questions I am tackling with.
+          How much control should the robot have? How should shared control be evaluated? Is it
+          better than full human control or full robot control? These were the questions I set out
+          to answer.
         </p>
 
-        <h2>3. Haptics Device</h2>
+        <h2>3. Haptic device</h2>
         <p>
-          There are many aspect to implement the shared-control. In this project, we study in the
-          aspect of haptics device where the subject can feel the assistance from robot by touch,
-          and the robot can know information from human's applied force and their skin conductance
-          level.
+          There are many ways to implement shared control. This project focused on a haptic device,
+          which lets the person feel the robot’s assistance through touch. It also lets the robot
+          sense the force the person applies, alongside their skin conductance level.
         </p>
 
-        <h2>4. Game Development</h2>
+        <h2>4. Game development</h2>
         <p>
-          I need to develop a game to act as the task. The game needed to has different level of
-          difficulty. The player should feel the dynamics of the game play and the assitance of
-          robot by touch. The game is developed using library CHAI3D, a powerful cross-platform C++
-          simulation framework. CHAI3D is an open source framework that supports a variety of
-          commercially-available three-, six- and seven-degree-of-freedom haptic devices, and makes
-          it simple to support new custom force feedback devices.
+          The task took the form of a game. It needed several levels of difficulty, and the player
+          had to feel both the game’s dynamics and the robot’s assistance through touch. I developed
+          it with CHAI3D, an open-source, cross-platform C++ simulation framework. CHAI3D supports
+          many commercially available haptic devices with three, six or seven degrees of freedom,
+          and makes it simple to add custom force-feedback devices.
         </p>
 
-        <h2>5. Reinforcement Learning</h2>
+        <h2>5. Reinforcement learning</h2>
         <p>
-          This is an optional section for the project, to investigate the performance of AI in the
+          An optional part of the project was to investigate how well an AI agent could perform the
           same task.
         </p>
       </article>
     </main>
 
-    <footer class="footer">
-      <p>Portfolio content adapted from qkloh25.github.io.</p>
-      <a href="index.html#work">Back to projects</a>
+    <footer class="footer wrap">
+      <p class="signoff"><img src="assets/brand/seal-qiankai-baiwen.svg" alt="千凱 name seal" width="34" height="64" /><span>© 2026 Loh Qian Kai</span></p>
+      <a href="index.html#projects">Back to projects ↑</a>
     </footer>
   </body>
 </html>

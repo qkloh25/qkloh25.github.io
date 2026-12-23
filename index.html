@@ -3,453 +3,404 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Loh Qian Kai | AI & Robotics Portfolio</title>
+    <title>Loh Qian Kai | Software Engineer · Computer Vision &amp; Applied AI</title>
     <meta
       name="description"
-      content="Portfolio of Loh Qian Kai, a Computer Science with AI graduate interested in machine learning, robotics, reinforcement learning, software engineering, and image processing."
+      content="Software engineer with 4+ years building industrial 3D measurement systems in C++, computer vision, GPU acceleration and deep learning, from applied research to deployed product."
     />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f7f75'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='24' font-family='Arial' font-weight='700' fill='white'%3ELQK%3C/text%3E%3C/svg%3E"
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#14161A" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://qkloh25.github.io/" />
+    <meta property="og:title" content="Loh Qian Kai | Software Engineer · Computer Vision &amp; Applied AI" />
+    <meta
+      property="og:description"
+      content="Software engineer with 4+ years building industrial 3D measurement systems in C++, computer vision, GPU acceleration and deep learning, from applied research to deployed product."
     />
+    <meta property="og:image" content="https://qkloh25.github.io/assets/brand/social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Montserrat:wght@600&display=swap"
       rel="stylesheet"
     />
+    <link rel="preload" as="image" href="assets/images/knight-fringes.webp" />
     <link rel="stylesheet" href="assets/styles.css" />
   </head>
   <body>
-    <header class="site-header" id="top">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="#top">LQK</a>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+    <a class="skip" href="#work">Skip to work</a>
+    <header class="masthead" id="top">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <a class="brand" href="#top">
+          <img src="assets/brand/qk-seal.svg" width="46" height="46" alt="" />
+          <span>Loh Qian Kai</span>
+        </a>
         <div class="nav-links">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#publications">Publications</a>
-          <a href="#achievements">Achievements</a>
-          <a href="#skills">Skills</a>
           <a href="#about">About</a>
+          <a href="#work">Work</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
-
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">AI, robotics, and applied software projects</p>
-          <h1>Loh Qian Kai</h1>
-          <p class="hero-text">
-            Computer Science with AI graduate from the University of Nottingham, interested in
-            machine learning, robotics, reinforcement learning, and practical systems that connect
-            research ideas to working products.
-          </p>
-          <div class="hero-actions" aria-label="Profile links">
-            <a class="button primary" href="#work">View projects</a>
-            <a class="button" href="https://github.com/qkloh25" target="_blank" rel="noreferrer">GitHub</a>
-            <a
-              class="button"
-              href="https://www.linkedin.com/in/qian-kai-loh-a117681a4/"
-              target="_blank"
-              rel="noreferrer"
-              >LinkedIn</a
-            >
-          </div>
-        </div>
-        <div class="hero-media profile-photo-card" aria-label="Profile photo and focus areas">
-          <img src="assets/images/profilepic.jpg" alt="Profile photo of Loh Qian Kai" />
-          <div class="hero-note">
-            <strong>Approach</strong>
-            <span>First-principles problem solver who takes ownership, finds root causes, and builds systematic engineering solutions.</span>
-          </div>
-        </div>
-      </section>
     </header>
 
     <main>
-      <section class="section intro-grid" id="about" aria-labelledby="about-title">
+      <section class="profile wrap" id="about" aria-labelledby="about-title">
         <div>
-          <p class="eyebrow">Profile</p>
-          <h2 id="about-title">Problem solver with a mathematics and chess background.</h2>
-        </div>
-        <div class="intro-copy">
-          <p>
-            I was inspired by AlphaZero to study computer science after growing up with a strong
-            interest in chess and mathematics. My work spans robotic guidance, EEG analysis,
-            mobile collaboration, database-backed web systems, game development, and image
-            processing.
-          </p>
-          <p>
-            Outside technical work, I enjoy cooking, problem solving, and badminton. I bring that
-            same practical, iterative mindset to software: understand the system, test ideas, and
-            keep improving until the result is useful.
-          </p>
-        </div>
-      </section>
-
-      <section class="section metrics" aria-label="Portfolio highlights">
-        <article>
-          <span>8</span>
-          <p>featured projects</p>
-        </article>
-        <article>
-          <span>1</span>
-          <p>published paper</p>
-        </article>
-      </section>
-
-      <section class="section resume-section" id="experience" aria-labelledby="experience-title">
-        <div class="section-heading compact">
-          <div>
-            <p class="eyebrow">Career</p>
-            <h2 id="experience-title">Experience</h2>
+          <p class="eyebrow">Software engineer · Computer vision</p>
+          <h1 id="about-title">Hi, I’m Qian Kai.</h1>
+          <p>I write C++ and CUDA software that helps machines see in 3D. For over four years, I’ve worked on industrial scanners at Taraz Metrology.</p>
+          <p>I grew up playing competitive chess and solving maths problems. Seeing AlphaZero play chess inspired me to study Computer Science with AI at the University of Nottingham. Away from the keyboard, I enjoy cooking and playing badminton.</p>
+          <div class="shortcuts">
+            <a class="button" href="#work">See my work ↓</a>
+            <a href="https://github.com/qkloh25" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/qian-kai-loh-a117681a4/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           </div>
-          <p class="section-note">
-            Professional experience across industrial metrology software, medical AI research, and mathematics education.
-          </p>
         </div>
+        <img class="portrait" src="assets/images/profilepic.webp" alt="Loh Qian Kai sitting on a park bench" width="750" height="1000" fetchpriority="high" />
+      </section>
 
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-media logo-media">
-              <img src="assets/images/TarazLogo.avif" alt="Taraz Metrology logo" />
-            </div>
-            <div class="timeline-copy">
-              <div class="timeline-role-header">
-                <div>
-                  <p class="item-date">August 2022 - Present</p>
-                  <h3>Software Engineer - Taraz Metrology</h3>
-                </div>
-                <p class="item-location">Nottingham, UK</p>
-              </div>
-              <p>
-                Develops fringe projection metrology software for surface measurement, including
-                hardware-agnostic architecture, OpenCV-based calibration, algorithm integration,
-                WPF/C++/CLI interfaces, and quality-assured releases for industrial systems.
+      <section id="work" aria-label="Interactive 3D scanning demonstration">
+        <div class="hero wrap">
+          <div class="hero-copy">
+            <div id="scan-description" aria-live="polite" aria-atomic="true">
+              <p class="eyebrow">My work · 3D measurement</p>
+              <h2>From light<br />to microns.</h2>
+              <p class="hero-text">
+                My work turns patterns of light into 3D measurements.
+                Drag across the knight to reveal its point cloud.
               </p>
             </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-media logo-media">
-              <img src="assets/images/vitrox.png" alt="ViTrox Corporation Berhad logo" />
+            <div class="hero-actions">
+              <button id="scan-next" class="button" type="button" hidden>
+                <span>How the scan works</span>
+                <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6"/></svg>
+              </button>
+              <button id="scan-prev" class="text-link" type="button" hidden>Previous</button>
+              <a class="text-link" href="#experience" id="see-work">Experience ↓</a>
             </div>
-            <div class="timeline-copy">
-              <div class="timeline-role-header">
-                <div>
-                  <p class="item-date">June 2021 - September 2021</p>
-                  <h3>Industrial Trainee - ViTrox Corporation Berhad</h3>
-                </div>
-                <p class="item-location">Penang, Malaysia</p>
+          </div>
+
+          <figure class="scan" aria-label="Interactive simulation of a chess knight scan">
+            <div class="scan-scene">
+              <div class="plinth" aria-hidden="true">
+                <svg viewBox="0 0 500 86" fill="none">
+                  <ellipse cx="250" cy="43" rx="245" ry="41" opacity=".22" />
+                  <ellipse cx="250" cy="43" rx="211" ry="35" opacity=".48" />
+                  <ellipse cx="250" cy="43" rx="240" ry="40" stroke-dasharray="1 11" stroke-width="5" opacity=".35"/>
+                </svg>
               </div>
-              <p>
-                Studied EEG and epileptic patterns, built a CNN-based real-time detection model,
-                and optimised Python data loading to reduce neural network training time from days
-                to hours.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-media logo-media">
-              <img src="assets/images/iomaths.png" alt="Olympic Edu Sdn Bhd logo" />
-            </div>
-            <div class="timeline-copy">
-              <div class="timeline-role-header">
-                <div>
-                  <p class="item-date">April 2019 - December 2020</p>
-                  <h3>Mathematics Tutor - Olympic Edu Sdn Bhd</h3>
-                </div>
-                <p class="item-location">Selangor, Malaysia</p>
+              <div class="knight">
+                <img class="solid" src="assets/images/knight.webp" width="832" height="832" fetchpriority="high"
+                  draggable="false" alt="An ivory chess knight" />
+                <canvas id="fringes" width="832" height="832" aria-hidden="true"></canvas>
+                <img class="points" src="assets/images/knight-points.webp" width="832" height="832"
+                  draggable="false" alt="" />
+                <div class="beam" aria-hidden="true"></div>
               </div>
-              <p>
-                Tutored mathematics for students aged 7 to 15, supported parent communication, and
-                helped organise a mathematics competition and online tutoring during the pandemic.
-              </p>
+              <span class="cross tl" aria-hidden="true"></span><span class="cross tr" aria-hidden="true"></span>
+              <span class="cross bl" aria-hidden="true"></span><span class="cross br" aria-hidden="true"></span>
+              <span class="scan-label" aria-hidden="true">Simulated<br />scan</span>
+              <button class="phase-toggle" type="button" aria-label="Pause phase shifting" hidden>
+                <svg class="pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10" /></svg>
+                <svg class="play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6Z" /></svg>
+                <span aria-hidden="true">φ <span id="angle">000°</span></span>
+              </button>
             </div>
-          </article>
+            <figcaption>
+              <div class="scan-range" hidden>
+                <span>Object</span>
+                <label class="scrubber">
+                  <span class="track" aria-hidden="true">
+                    <span class="handle"><svg class="arrow" viewBox="0 0 20 20"><path d="m7 6-4 4 4 4m6-8 4 4-4 4"/></svg></span>
+                  </span>
+                  <input type="range" min="0" max="100" value="42" aria-label="Reveal the knight’s point cloud" />
+                </label>
+                <span>Point cloud</span>
+              </div>
+              <div class="exposures" role="group" aria-label="Pause at a phase angle" hidden>
+                <button type="button" data-angle="0">0°</button>
+                <button type="button" data-angle="90">90°</button>
+                <button type="button" data-angle="180">180°</button>
+                <button type="button" data-angle="270">270°</button>
+              </div>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="section resume-section" id="publications" aria-labelledby="publications-title">
-        <div class="section-heading compact">
-          <div>
-            <p class="eyebrow">Research</p>
-            <h2 id="publications-title">Publication</h2>
-          </div>
-          <p class="section-note">
-            Recent publication of my work.
-          </p>
-        </div>
-
-        <article class="publication-card">
-          <p class="item-date">Procedia CIRP - 2026</p>
-          <h3>A cyber-physical system for adaptive quality control loops based on fringe projection measurements</h3>
-          <p>
-            Contributed the industrial measurement perspective behind the study, with a main role
-            in consulting on fringe projection technology, supporting the hardware integration, and
-            providing measurement capability for adaptive manufacturing feedback and feedforward
-            loops.
-          </p>
-          <a href="https://www.sciencedirect.com/science/article/pii/S2212827125009618" aria-label="Replace with publication link">Link to the paper</a>
-        </article>
-      </section>
-
-      <section class="section resume-section" id="achievements" aria-labelledby="achievements-title">
-        <div class="section-heading compact">
-          <div>
-            <p class="eyebrow">Achievements</p>
-            <h2 id="achievements-title">Tournaments & Awards</h2>
-          </div>
-          <p class="section-note">
-            Academic and chess competition results from high school.
-          </p>
-        </div>
-
-        <div class="awards-layout">
-          <div class="award-groups">
-            <article class="award-group">
-              <h3>Academics</h3>
-              <dl class="award-list">
-                <div>
-                  <dt>2018</dt>
-                  <dd>The University of St Andrews Mathematics Challenge - Malaysia</dd>
-                  <dd>Bronze Award (Top 10)</dd>
-                </div>
-                <div>
-                  <dt>2018</dt>
-                  <dd>Australian Mathematics Competition - Malaysia</dd>
-                  <dd>High Distinction</dd>
-                </div>
-                <div>
-                  <dt>2017</dt>
-                  <dd>Australian Mathematics Competition - Malaysia</dd>
-                  <dd>Distinction</dd>
-                </div>
-                <div>
-                  <dt>2017</dt>
-                  <dd>Singapore and Asian School Mathematics Olympiad - Year 11</dd>
-                  <dd>Gold Award</dd>
-                </div>
-                <div>
-                  <dt>2017</dt>
-                  <dd>Kangaroo Math Competition Malaysia (KMC)</dd>
-                  <dd>Silver Award</dd>
-                </div>
-              </dl>
-            </article>
-
-            <article class="award-group">
-              <h3>Sports and Competitions</h3>
-              <dl class="award-list">
-                <div>
-                  <dt>2018</dt>
-                  <dd>MRSM Bentong Open Chess Tournament</dd>
-                  <dd>Team Champion</dd>
-                </div>
-                <div>
-                  <dt>2017</dt>
-                  <dd>District Sentul Chess Championship U18 Individual</dd>
-                  <dd>3rd runner-up</dd>
-                </div>
-                <div>
-                  <dt>2017</dt>
-                  <dd>District Sentul Chess Championship U18 Team</dd>
-                  <dd>1st runner-up</dd>
-                </div>
-                <div>
-                  <dt>2016</dt>
-                  <dd>District Sentul Chess Championship U18 Team</dd>
-                  <dd>Champion</dd>
-                </div>
-                <div>
-                  <dt>2016</dt>
-                  <dd>State Kuala Lumpur Chess Championship U18 Team</dd>
-                  <dd>2nd runner-up</dd>
-                </div>
-                <div>
-                  <dt>2015</dt>
-                  <dd>District Sentul Chess Championship U18 Team</dd>
-                  <dd>1st runner-up</dd>
-                </div>
-              </dl>
-            </article>
-          </div>
-
-          <aside class="award-photo-gallery" aria-label="Awards photo gallery">
-            <img src="assets/images/award-1.jpg" alt="Award certificate or tournament photo" />
-            <img src="assets/images/award-2.jpg" alt="Award certificate or tournament photo" />
-            <img src="assets/images/award-3.jpg" alt="Award certificate or tournament photo" />
-          </aside>
-        </div>
-      </section>
-
-      <section class="section" id="work" aria-labelledby="work-title">
+      <section id="experience" class="section wrap" aria-labelledby="experience-title">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Selected work</p>
-            <h2 id="work-title">Projects</h2>
+            <p class="eyebrow">01 / Work</p>
+            <h2 id="experience-title">Experience</h2>
           </div>
-          <div class="filters" aria-label="Project filters">
-            <button class="filter active" type="button" data-filter="all">All</button>
-            <button class="filter" type="button" data-filter="machine-learning">Machine learning</button>
-            <button class="filter" type="button" data-filter="software">Software</button>
-            <button class="filter" type="button" data-filter="image-processing">Image processing</button>
+          <div class="shortcuts">
+            <a href="#publications">Research ↓</a>
+            <a href="#projects">Projects ↓</a>
+            <a href="#skills">Skills ↓</a>
           </div>
         </div>
+        <article class="role current">
+          <div class="role-org">
+            <div class="logo"><img src="assets/images/TarazLogo.avif" width="608" height="198" alt="Taraz Metrology" loading="lazy" /></div>
+            <p>Aug 2022 – Present<br />Nottingham, UK</p>
+          </div>
+          <div>
+            <h3>Software Engineer <span>at <a href="https://www.taraz-metrology.com/" target="_blank" rel="noopener noreferrer">Taraz Metrology&nbsp;↗</a></span></h3>
+            <p>I’ve spent over four years building C++ software for industrial 3D scanners. My work includes camera and projector calibration, phase extraction, triangulation and point-cloud processing.</p>
+            <ul class="work-notes">
+              <li>
+                <h4>Reduced measured flatness error from about 120&nbsp;µm to 35&nbsp;µm</h4>
+                <p>I improved the optics and tested the changes experimentally. The measured flatness error came in 15&nbsp;µm below the 50&nbsp;µm target.</p>
+              </li>
+              <li>
+                <h4>Accelerated the phase processing kernel by 19.7× with CUDA</h4>
+                <p>I wrote a CUDA kernel for 65&nbsp;MP images. The phase processing step took 31.9&nbsp;ms on the GPU, down from 629&nbsp;ms on the CPU.</p>
+              </li>
+              <li>
+                <h4>Bringing learned features into C++</h4>
+                <p>I integrated XFeat and learned edge detection into native C++ pipelines with ONNX Runtime for 3D hole and contour measurement.</p>
+              </li>
+              <li>
+                <h4>Making the software work across hardware</h4>
+                <p>I separated the measurement pipeline from specific hardware and added profiling, logging and tools built with ImGui and OpenGL.</p>
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="role">
+          <div class="role-org">
+            <div class="logo"><img src="assets/images/vitrox.png" width="225" height="225" alt="ViTrox" loading="lazy" /></div>
+            <p>Jun – Sep 2021<br />Penang, Malaysia</p>
+          </div>
+          <div>
+            <h3>Industrial Trainee <span>at ViTrox Corporation Berhad</span></h3>
+            <p>I studied EEG patterns and built a convolutional neural network for real-time spike detection. Improving the Python data loader cut training time from days to hours.</p>
+            <a class="inline-link" href="eeg-analysis.html">Read the EEG study →</a>
+          </div>
+        </article>
+        <article class="role">
+          <div class="role-org">
+            <div class="logo"><img src="assets/images/iomaths.png" width="657" height="254" alt="ioMaths" loading="lazy" /></div>
+            <p>Apr 2019 – Dec 2020<br />Selangor, Malaysia</p>
+          </div>
+          <div>
+            <h3>Mathematics Tutor <span>at Olympic Edu Sdn Bhd</span></h3>
+            <p>I taught maths to students aged 7 to 15, worked with parents, and helped organise a mathematics competition and online lessons during the pandemic.</p>
+          </div>
+        </article>
+        <article class="paper" id="publications">
+          <div>
+            <p class="eyebrow">Research</p>
+            <p>Procedia CIRP · 2026</p>
+          </div>
+          <div>
+            <h3>A cyber-physical system for adaptive quality control loops based on fringe projection measurements</h3>
+            <p>I consulted on fringe projection technology, supported hardware integration and provided measurement capability for adaptive manufacturing feedback and feedforward loops.</p>
+            <a class="inline-link" href="https://www.sciencedirect.com/science/article/pii/S2212827125009618" target="_blank" rel="noreferrer">Read the paper on ScienceDirect ↗</a>
+          </div>
+        </article>
+      </section>
 
+      <section class="section wrap" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / Project archive</p>
+            <h2 id="projects-title">Selected projects</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Project filters" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="machine-learning" aria-pressed="false">Machine learning</button>
+            <button type="button" data-filter="software" aria-pressed="false">Software</button>
+            <button type="button" data-filter="image-processing" aria-pressed="false">Image processing</button>
+          </div>
+        </div>
+        <p class="sr-only" id="project-status" aria-live="polite"></p>
         <div class="project-grid">
-          <article class="project featured" data-category="machine-learning">
-            <div class="project-images grid-four">
-              <img src="assets/images/FYP1.png" alt="Final year project interface" />
-              <img src="assets/images/FYP2.jpg" alt="Robotic guidance setup" />
-              <img src="assets/images/tiltboard.png" alt="Tilt board simulation" />
-              <img src="assets/images/ball_motion2.png" alt="Ball motion graph" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Machine Learning · Robotics · 2021</p>
-              <h3>Variable Autonomy Robotic Guidance</h3>
-              <p>
-                Final year project exploring robotic guidance that adapts autonomy based on human
-                stress levels indicated by physiological signals.
-              </p>
-              <a href="fyp.html">Read case study</a>
+          <article class="project" data-category="machine-learning">
+            <a class="project-cover cover-1" href="assets/images/EEG.png">
+              <img src="assets/images/EEG.png" alt="EEG signal analysis chart" loading="lazy" decoding="async" />
+              <span>1 image ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/EEG.png" alt="EEG signal analysis chart" />
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">Machine learning · 2021</p>
+              <h3>EEG spike detection</h3>
+              <p>I reduced training time from days to hours. The harder problem was understanding why performance fell on a new patient’s data.</p>
+              <div class="project-links">
+                <a class="inline-link" href="eeg-analysis.html">Read project →</a>
+              </div>
             </div>
           </article>
 
           <article class="project" data-category="machine-learning">
-            <div class="project-images">
-              <img src="assets/images/EEG.png" alt="EEG signal analysis chart" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Machine Learning · Healthcare</p>
-              <h3>EEG Analysis for Child Epilepsy Detection</h3>
-              <p>
-                Analysis of EEG patterns for epilepsy detection, using signal-focused workflows to
-                support classification and medical insight.
-              </p>
-              <a href="eeg-analysis.html">View project</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="machine-learning image-processing">
-            <div class="project-images split">
-              <img src="assets/images/shopeelogo.jpg" alt="Shopee logo" />
-              <img src="assets/images/shopee.png" alt="Shopee Code League data examples" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Machine Learning · Competition · 2020</p>
-              <h3>Shopee Code League 2020</h3>
-              <p>
-                Competition work across data-driven challenges, including exploratory analysis and
-                model-building under practical constraints.
-              </p>
-              <a href="shopee-code-league.html">View challenge</a>
+            <a class="project-cover cover-0" href="assets/images/FYP1.png">
+              <img src="assets/images/FYP1.png" alt="Haptic device for force feedback" loading="lazy" decoding="async" />
+              <span>4 images ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/FYP1.png" alt="Haptic device for force feedback" />
+              <img src="assets/images/FYP2.jpg" alt="Skin conductance sensors on a hand" />
+              <img src="assets/images/tiltboard.png" alt="Tilt board game layout" />
+              <img src="assets/images/ball_motion2.png" alt="Ball motion in the CHAI3D simulation" />
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">Robotics · 2021</p>
+              <h3>Variable autonomy robotic guidance</h3>
+              <p>Could a robot change how much help it gives a person based on skin conductance? My final-year project explored that question through a haptic game.</p>
+              <div class="project-links">
+                <a class="inline-link" href="fyp.html">Read project →</a>
+              </div>
             </div>
           </article>
 
           <article class="project" data-category="software image-processing">
-            <div class="project-images grid-four">
+            <a class="project-cover cover-3" href="assets/images/ARSrobotics4.png">
+              <img src="assets/images/ARSrobotics4.png" alt="ROS navigation output" loading="lazy" decoding="async" />
+              <span>4 images ⤢</span>
+            </a>
+            <template>
               <img src="assets/images/ARSrobotics2.png" alt="ROS robot navigation map" />
               <img src="assets/images/ARSrobotics1.jpg" alt="Gazebo robot scene" />
               <img src="assets/images/ARSrobotics3.jpg" alt="Robot simulation view" />
               <img src="assets/images/ARSrobotics4.png" alt="ROS navigation output" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Software Engineering · ROS · 2021</p>
-              <h3>Gazebo Robot Navigation with ROS</h3>
-              <p>
-                Built navigation behavior for a simulated robot in Gazebo using ROS, joining
-                perception, movement, and environment feedback.
-              </p>
-              <a href="ros-navigation.html">View project</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="software">
-            <div class="project-images split">
-              <img src="assets/images/SEGP1.jpg" alt="Mobile collaboration app screen" />
-              <img src="assets/images/SEGP2.jpg" alt="Bluetooth collaboration app screen" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Software Engineering · Android · 2020</p>
-              <h3>Ad-Hoc Network for Mobile Collaboration</h3>
-              <p>
-                Group project focused on Bluetooth connectivity between multiple Android phones for
-                device-to-device collaboration.
-              </p>
-              <a href="https://github.com/Group-10b-SE-GP/BlueKa" target="_blank" rel="noreferrer">GitHub repository</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="software">
-            <div class="project-images grid-four">
-              <img src="assets/images/frog1.png" alt="Jumper Frog game start screen" />
-              <img src="assets/images/frog2.png" alt="Jumper Frog gameplay" />
-              <img src="assets/images/frog3.png" alt="Jumper Frog level view" />
-              <img src="assets/images/frog4.png" alt="Jumper Frog game menu" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Software Engineering · JavaFX · 2020</p>
-              <h3>Jumper Frog Game</h3>
-              <p>
-                A JavaFX mini game rebuilt from a corrupted assignment version, improving gameplay,
-                structure, and reliability.
-              </p>
-              <a href="https://github.com/qkloh25/COMP2042_CW_lohqiankai" target="_blank" rel="noreferrer">GitHub repository</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="software">
-            <div class="project-images">
-              <img src="assets/images/sakila.png" alt="CD shop web server interface" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Software Engineering · PHP · SQL</p>
-              <h3>CD Shop Web Server</h3>
-              <p>
-                Database-backed CD shop web server using PHP to fetch and present SQL data for an
-                online Sakila store.
-              </p>
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">Robotics · 2021</p>
+              <h3>Robot navigation with ROS</h3>
+              <p>I combined localisation, colour detection and PID control to guide a simulated robot through Gazebo.</p>
               <div class="project-links">
-                <a href="https://github.com/qkloh25/mikeCD" target="_blank" rel="noreferrer">GitHub repository</a>
-                <a href="https://www.youtube.com/watch?v=BLTIgLqDCrA&t" target="_blank" rel="noreferrer">Video demo</a>
+                <a class="inline-link" href="ros-navigation.html">Read project →</a>
               </div>
             </div>
           </article>
 
           <article class="project" data-category="image-processing">
-            <div class="project-images grid-four">
-              <img src="assets/images/nuclei4.jpg" alt="Microscope nuclei source image" />
+            <a class="project-cover cover-7" href="assets/images/nuclei3.png">
+              <img src="assets/images/nuclei3.png" alt="Detected nuclei result" loading="lazy" decoding="async" />
+              <span>4 images ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/nuclei4.jpg" alt="Original microscope image" />
               <img src="assets/images/nuclei1.png" alt="Nuclei processing stage one" />
               <img src="assets/images/nuclei2.png" alt="Nuclei processing stage two" />
               <img src="assets/images/nuclei3.png" alt="Detected nuclei result" />
-            </div>
-            <div class="project-content">
-              <p class="project-meta">Image Processing · MATLAB · 2020</p>
-              <h3>Nuclei Detection</h3>
-              <p>
-                Used MATLAB image processing libraries to process nuclei imagery and isolate visible
-                nuclei from microscopy data.
-              </p>
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">Image processing · 2020</p>
+              <h3>Nuclei detection</h3>
+              <p>I used MATLAB to isolate cell nuclei in microscopy images. The gallery follows the original image through each processing step.</p>
               <div class="project-links">
-                <a href="https://github.com/qkloh25/NucleiDetection" target="_blank" rel="noreferrer">GitHub repository</a>
-                <a href="https://www.youtube.com/watch?v=EtSChgfnfZw" target="_blank" rel="noreferrer">Video demo</a>
+                <a class="inline-link" href="https://github.com/qkloh25/NucleiDetection" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+                <a class="inline-link" href="https://www.youtube.com/watch?v=EtSChgfnfZw" target="_blank" rel="noreferrer">Video demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="machine-learning image-processing">
+            <a class="project-cover cover-2" href="assets/images/shopee.png">
+              <img src="assets/images/shopee.png" alt="Shopee Code League data examples" loading="lazy" decoding="async" />
+              <span>2 images ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/shopeelogo.jpg" alt="Shopee logo" />
+              <img src="assets/images/shopee.png" alt="Shopee Code League data examples" />
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">Machine learning · 2020</p>
+              <h3>Shopee Code League</h3>
+              <p>I trained my first product classifier using PyTorch and ResNet, from preparing nearly 10 GB of images to evaluating the model in a two-week competition.</p>
+              <div class="project-links">
+                <a class="inline-link" href="shopee-code-league.html">Read project →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="software">
+            <a class="project-cover cover-4" href="assets/images/SEGP2.jpg">
+              <img src="assets/images/SEGP2.jpg" alt="Bluetooth collaboration app screen" loading="lazy" decoding="async" />
+              <span>2 images ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/SEGP1.jpg" alt="Mobile collaboration app screen" />
+              <img src="assets/images/SEGP2.jpg" alt="Bluetooth collaboration app screen" />
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">Android · 2020</p>
+              <h3>Mobile collaboration over Bluetooth</h3>
+              <p>Our team built an Android app that connects multiple phones over Bluetooth for device-to-device collaboration.</p>
+              <div class="project-links">
+                <a class="inline-link" href="https://github.com/Group-10b-SE-GP/BlueKa" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="software">
+            <a class="project-cover cover-5" href="assets/images/frog2.png">
+              <img src="assets/images/frog2.png" alt="Jumper Frog gameplay" loading="lazy" decoding="async" />
+              <span>4 images ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/frog1.png" alt="Jumper Frog game start screen" />
+              <img src="assets/images/frog2.png" alt="Jumper Frog gameplay" />
+              <img src="assets/images/frog3.png" alt="Jumper Frog level view" />
+              <img src="assets/images/frog4.png" alt="Jumper Frog game menu" />
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">JavaFX · 2020</p>
+              <h3>Jumper Frog</h3>
+              <p>I rebuilt a damaged game assignment in JavaFX, improving the gameplay, structure and reliability.</p>
+              <div class="project-links">
+                <a class="inline-link" href="https://github.com/qkloh25/COMP2042_CW_lohqiankai" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="software">
+            <a class="project-cover cover-6" href="assets/images/sakila.png">
+              <img src="assets/images/sakila.png" alt="CD shop web server interface" loading="lazy" decoding="async" />
+              <span>1 image ⤢</span>
+            </a>
+            <template>
+              <img src="assets/images/sakila.png" alt="CD shop web server interface" />
+            </template>
+            <div class="project-description">
+              <p class="eyebrow">PHP · SQL</p>
+              <h3>CD shop web server</h3>
+              <p>I built a database-backed storefront using PHP to retrieve and display records from the Sakila database.</p>
+              <div class="project-links">
+                <a class="inline-link" href="https://github.com/qkloh25/mikeCD" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+                <a class="inline-link" href="https://www.youtube.com/watch?v=BLTIgLqDCrA&t" target="_blank" rel="noreferrer">Video demo ↗</a>
               </div>
             </div>
           </article>
         </div>
+        <dialog class="gallery" aria-labelledby="gallery-title">
+          <div class="gallery-top">
+            <h3 id="gallery-title"></h3>
+            <button class="close" type="button" aria-label="Close gallery">×</button>
+          </div>
+          <img class="gallery-photo" alt="" />
+          <div class="gallery-bottom">
+            <button class="previous" type="button" aria-label="Previous image">←</button>
+            <span aria-live="polite"></span>
+            <button class="next" type="button" aria-label="Next image">→</button>
+          </div>
+        </dialog>
       </section>
 
-      <section class="section skills" id="skills" aria-labelledby="skills-title">
-        <div>
-          <p class="eyebrow">Capabilities</p>
-          <h2 id="skills-title">Skills</h2>
+      <section class="section wrap" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / Toolkit</p>
+            <h2 id="skills-title">Skills</h2>
+          </div>
         </div>
         <div class="skills-content">
           <article class="skill-group">
@@ -462,7 +413,7 @@
               <span>Robotics</span>
               <span>Physiological signals</span>
               <span>EEG analysis</span>
-              <span>Android Bluetooth</span>
+              <span>Bluetooth on Android</span>
             </div>
           </article>
 
@@ -480,6 +431,8 @@
           <article class="skill-group">
             <h3>Frameworks</h3>
             <div class="skill-list">
+              <span>CUDA</span>
+              <span>ONNX Runtime</span>
               <span>.NET</span>
               <span>GoogleTest</span>
               <span>NUnit</span>
@@ -521,23 +474,108 @@
         </div>
       </section>
 
-      <section class="section contact" id="contact" aria-labelledby="contact-title">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">Open to AI, robotics, and software opportunities.</h2>
+      <div class="archive wrap">
+        <details id="achievements">
+          <summary>Mathematics awards &amp; chess tournaments <span>2015 – 2018</span></summary>
+        <div class="awards-layout">
+          <div class="award-groups">
+            <article class="award-group">
+              <h3>Academics</h3>
+              <dl class="award-list">
+                <div>
+                  <dt>2018</dt>
+                  <dd>The University of St Andrews Mathematics Challenge - Malaysia</dd>
+                  <dd>Bronze Award (Top 10)</dd>
+                </div>
+                <div>
+                  <dt>2018</dt>
+                  <dd>Australian Mathematics Competition - Malaysia</dd>
+                  <dd>High Distinction</dd>
+                </div>
+                <div>
+                  <dt>2017</dt>
+                  <dd>Australian Mathematics Competition - Malaysia</dd>
+                  <dd>Distinction</dd>
+                </div>
+                <div>
+                  <dt>2017</dt>
+                  <dd>Singapore and Asian School Mathematics Olympiad - Year 11</dd>
+                  <dd>Gold Award</dd>
+                </div>
+                <div>
+                  <dt>2017</dt>
+                  <dd>Kangaroo Math Competition Malaysia (KMC)</dd>
+                  <dd>Silver Award</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="award-group">
+              <h3>Chess</h3>
+              <dl class="award-list">
+                <div>
+                  <dt>2018</dt>
+                  <dd>MRSM Bentong Open Chess Tournament</dd>
+                  <dd>Team Champion</dd>
+                </div>
+                <div>
+                  <dt>2017</dt>
+                  <dd>District Sentul Chess Championship U18 Individual</dd>
+                  <dd>3rd runner-up</dd>
+                </div>
+                <div>
+                  <dt>2017</dt>
+                  <dd>District Sentul Chess Championship U18 Team</dd>
+                  <dd>1st runner-up</dd>
+                </div>
+                <div>
+                  <dt>2016</dt>
+                  <dd>District Sentul Chess Championship U18 Team</dd>
+                  <dd>Champion</dd>
+                </div>
+                <div>
+                  <dt>2016</dt>
+                  <dd>State Kuala Lumpur Chess Championship U18 Team</dd>
+                  <dd>2nd runner-up</dd>
+                </div>
+                <div>
+                  <dt>2015</dt>
+                  <dd>District Sentul Chess Championship U18 Team</dd>
+                  <dd>1st runner-up</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+
+          <aside class="award-photo-gallery" aria-label="Awards photo gallery">
+            <img src="assets/images/award-1.jpg" loading="lazy" alt="School team receiving a mathematics competition trophy" width="960" height="640" />
+            <img src="assets/images/award-2.jpg" loading="lazy" alt="Senior division mathematics awards ceremony" width="960" height="640" />
+            <img src="assets/images/award-3.jpg" loading="lazy" alt="Chess team with their tournament certificates" width="778" height="778" />
+          </aside>
         </div>
-        <div class="contact-actions">
-          <a class="button primary" href="https://www.linkedin.com/in/qian-kai-loh-a117681a4/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
-          <a class="button" href="https://github.com/qkloh25" target="_blank" rel="noreferrer">Explore GitHub</a>
+        </details>
+      </div>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Get in touch.</h2>
+            <p>I’m open to software engineering roles and projects in computer vision and applied AI.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button" href="https://www.linkedin.com/in/qian-kai-loh-a117681a4/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+            <a class="text-link" href="https://github.com/qkloh25" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <p></p>
-      <a href="#top">Back to top</a>
+    <footer class="footer wrap">
+      <p class="signoff"><img src="assets/brand/seal-qiankai-baiwen.svg" alt="千凱 name seal" width="34" height="64" /><span>© 2026 Loh Qian Kai</span></p>
+      <a href="#top">Back to top ↑</a>
     </footer>
-
-    <script src="assets/main.js"></script>
+    <script src="assets/scan.js" defer></script>
+    <script src="assets/main.js" defer></script>
   </body>
 </html>
