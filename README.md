@@ -15,6 +15,10 @@ Static portfolio website built for GitHub Pages using the content and images fro
 
 Open `index.html` directly or serve the folder with any static web server.
 
+The pages link to `styles.css`, `scan.js` and `main.js` with a version, such as
+`?v=20261223`. Change it in every page whenever you publish an edit to one of these
+files, so returning visitors don't get a new page with an old saved stylesheet.
+
 ## Knight demonstration
 
 The scan plays once, when most of the knight has scrolled into view. The stripes
